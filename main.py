@@ -9,7 +9,7 @@ problems = {"Problema A": "¿Cuánto se mueve el precio en días de volumen alto
             "Problema C": "¿El precio se mueve más entre el cierre y la apertura siguiente, o durante la sesión? Tip: log(open/close) vs log(close/open)"}
 
 def main():
-    input_name = input("Enter your name: ")
+    input_name = input("Enter your name:")
     random.seed(int(hashlib.sha256(input_name.strip().lower().encode()).hexdigest(), 16))
     tickets = open("ticks.txt", "r").read().splitlines()
     your_ticket = random.choice(tickets)
